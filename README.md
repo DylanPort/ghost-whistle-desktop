@@ -61,9 +61,9 @@ npm run build:linux  # Linux
 ## Technology
 
 - **Electron** - Cross-platform desktop framework
-- **React** - UI library
 - **WebSocket** - Real-time communication
-- **TailwindCSS** - Styling
+- **Node.js** - Local node server (`node-server.js`)
+- **HTML/CSS** - Terminal-style UI
 
 ## Support
 
