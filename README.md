@@ -2,13 +2,11 @@
 
 Professional privacy node software for the Ghost Whistle network.
 
+Electron desktop app that runs a Ghost Whistle node 24/7 from the system tray and links it to the operator's Solana wallet for rewards.
+
 ## Download
 
-Get the latest version for your platform:
-
-- **Windows**: [Download .exe installer](https://github.com/YOUR_USERNAME/ghost-whistle-desktop/releases/latest)
-- **macOS**: [Download .dmg installer](https://github.com/YOUR_USERNAME/ghost-whistle-desktop/releases/latest)
-- **Linux**: [Download .AppImage](https://github.com/YOUR_USERNAME/ghost-whistle-desktop/releases/latest)
+Installers for Windows, macOS and Linux are not published yet. For now, [build from source](#build-from-source).
 
 ## Features
 
@@ -21,14 +19,13 @@ Get the latest version for your platform:
 
 ## Quick Start
 
-1. Download installer for your platform
-2. Install and launch the app
-3. Go to Settings
-4. Enter your Solana wallet address
-5. Click "Save Settings"
-6. Go to Dashboard
-7. Click "[INITIALIZE NODE]"
-8. Start earning!
+1. Build and launch the app (see below)
+2. Go to Settings
+3. Enter your Solana wallet address
+4. Click "Save Settings"
+5. Go to Dashboard
+6. Click "[INITIALIZE NODE]"
+7. Start earning!
 
 ## System Requirements
 
@@ -43,7 +40,7 @@ Get the latest version for your platform:
 
 ```bash
 # Clone repository
-git clone https://github.com/YOUR_USERNAME/ghost-whistle-desktop.git
+git clone https://github.com/DylanPort/ghost-whistle-desktop.git
 cd ghost-whistle-desktop
 
 # Install dependencies
@@ -72,7 +69,7 @@ npm run build:linux  # Linux
 
 - **Website**: [ghostwhistle.com](https://ghostwhistle.com)
 - **Discord**: Join our community
-- **Issues**: [GitHub Issues](https://github.com/YOUR_USERNAME/ghost-whistle-desktop/issues)
+- **Issues**: [GitHub Issues](https://github.com/DylanPort/ghost-whistle-desktop/issues)
 
 ## License
 
@@ -80,4 +77,4 @@ MIT License - See LICENSE file for details
 
 ---
 
-Made with ⚡ by the Ghost Whistle team
+Made with ⚡ by the Ghost Whistle team · [@DylanPort](https://github.com/DylanPort) · [@typostruct on X](https://x.com/typostruct)
